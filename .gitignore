@@ -1,0 +1,27 @@
+# Environment
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Data files
+backend/data/raw/
+backend/data/processed/
+backend/data/features/
+backend/data/baseline/
+
+# Models
+backend/data/models/
+
+# Logs
+backend/data/logs/
+
+# VS Code
+.vscode/
+
+# Notebooks checkpoints
+.ipynb_checkpoints/
